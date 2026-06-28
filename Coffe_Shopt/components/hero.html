@@ -1,0 +1,117 @@
+<!-- ============================================
+     COMPONENT: HERO SLIDER
+     ============================================ -->
+<section class="relative min-h-[95vh] flex items-center overflow-hidden">
+  <!-- Slider Background -->
+  <div class="absolute inset-0 z-0 slider-container">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1920&q=80');"></div>
+      <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1559056199-5a47f60c5053?w=1920&q=80');"></div>
+      <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1920&q=80');"></div>
+      <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=1920&q=80');"></div>
+      <div class="slider-slide" style="background-image: url('https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=1920&q=80');"></div>
+    </div>
+    
+    <!-- Navigation Buttons -->
+    <button class="slider-btn prev" id="prevSlide" aria-label="السابق">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+    </button>
+    <button class="slider-btn next" id="nextSlide" aria-label="التالي">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+      </svg>
+    </button>
+    
+    <!-- Dots -->
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+
+  <!-- Gradient Overlays -->
+  <div class="absolute inset-0 bg-gradient-to-r from-[#1a100c]/90 via-[#2d1f14]/70 to-transparent z-1"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-[#1a100c]/40 to-transparent z-1"></div>
+
+  <!-- Content -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10 text-white w-full">
+    <div class="max-w-2xl">
+      <!-- Brand -->
+      <div class="flex items-center gap-4 mb-6">
+        <div class="relative">
+          <img src="assets/images/logo.jpg" 
+               alt="شعار مطحن بن السلطان" 
+               class="w-20 h-20 rounded-full border-2 border-[#b8956a]/50 shadow-2xl bg-white/10 backdrop-blur-sm p-1" 
+               style="object-fit: contain; background: rgba(255,255,255,0.95); border-radius: 50%; border: 2px solid rgba(184, 149, 106, 0.5); box-shadow: 0 8px 32px rgba(0,0,0,0.3); padding: 4px; display: block;"
+               onerror="this.src='https://via.placeholder.com/80/ffffff/b8956a?text=ES'"/>
+          <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-[#25D366] rounded-full border-2 border-white flex items-center justify-center text-white text-xs font-bold">✓</div>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-2xl font-bold tracking-tight">مطحن بن السلطان</span>
+            <span class="text-xs bg-[#b8956a]/20 text-[#b8956a] px-3 py-0.5 rounded-full border border-[#b8956a]/30">مُعتمد</span>
+          </div>
+          <span class="text-sm text-white/70 flex items-center gap-2 mt-0.5">
+            <span class="inline-block w-1.5 h-1.5 bg-[#25D366] rounded-full"></span>
+            منذ 1980 · السويس، مصر
+          </span>
+        </div>
+      </div>
+
+      <!-- Headline -->
+      <h1 class="hero-headline font-extrabold leading-[1.1] tracking-tight">
+        <span class="text-white">قهوة مختصة</span><br />
+        <span class="text-[#25D366] relative">
+          من السويس
+          <svg class="absolute -bottom-2 left-0 w-full h-1" viewBox="0 0 200 4" fill="none">
+            <rect width="200" height="4" rx="2" fill="#25D366" opacity="0.3"/>
+            <rect width="80" height="4" rx="2" fill="#25D366"/>
+          </svg>
+        </span>
+      </h1>
+
+      <!-- Description -->
+      <p class="mt-6 text-lg sm:text-xl text-white/90 max-w-xl leading-relaxed font-light">
+        تحميص بحرفية منذ أكثر من 40 عاماً. قهوة طازجة، 
+        <span class="text-[#b8956a] font-medium">فروعنا في الغريب – ميدان الكسارة</span> 
+        و <span class="text-[#b8956a] font-medium">السلام – شارع عثمان</span>.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="https://wa.me/201013306090?text=أهلاً%20السلطان%20أريد%20طلب" 
+           target="_blank" 
+           rel="noopener" 
+           class="group btn-whatsapp px-8 py-3.5 rounded-full text-base font-semibold shadow-lg hover:shadow-2xl transition-all duration-300 flex items-center gap-2 hover:scale-105">
+          <svg class="w-5 h-5 group-hover:rotate-12 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          اطلب الآن
+          <span class="text-xs opacity-70 group-hover:opacity-100 transition">↗</span>
+        </a>
+        <a href="#products" 
+           class="btn-outline-whatsapp px-8 py-3.5 rounded-full text-base font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg backdrop-blur-sm bg-white/5">
+          اكتشف المنتجات
+        </a>
+      </div>
+
+      <!-- Trust Indicators -->
+      <div class="mt-10 flex items-center gap-6 text-sm text-white/70 flex-wrap">
+        <div class="flex items-center gap-2">
+          <span class="text-yellow-400 text-lg">★</span>
+          <span class="font-medium text-white">4.9</span>
+          <span class="text-white/60">(200+ تقييم)</span>
+        </div>
+        <span class="w-px h-6 bg-white/20"></span>
+        <div class="flex items-center gap-2">
+          <span class="text-lg">🇪🇬</span>
+          <span>فرع الغريب – ميدان الكسارة</span>
+        </div>
+        <span class="w-px h-6 bg-white/20 hidden sm:block"></span>
+        <div class="flex items-center gap-2">
+          <span class="text-lg">📍</span>
+          <span>فرع السلام – شارع عثمان</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
